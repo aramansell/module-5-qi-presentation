@@ -1,0 +1,12 @@
+{
+  "name": "kci-module-5-qi-presentation",
+  "version": "1.0.0",
+  "description": "KCI APP Hematology/Oncology Fellowship — Module 5: Fundamentals of Quality Improvement and Patient Safety (Reveal.js)",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 8000"
+  },
+  "dependencies": {
+    "reveal.js": "^6.0.2"
+  }
+}
